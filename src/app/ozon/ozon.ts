@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { months, products } from '../utils/mockedData';
+import { months, products, Product } from '../utils/mockedData';
 import { randInt } from '../utils/random';
 
 @Component({
@@ -17,5 +17,7 @@ export class Ozon {
   protected reviews: number = randInt(0, 100);
   protected day: number = randInt(1, 28);
   protected month: string = months[randInt(0, months.length - 1)];
-  protected product:string = products
+  private product: Product = products[randInt(0, products.length - 1)];
+  protected productName: string = this.product.name;
+  protected productDesc: string = this.product.description;
 }

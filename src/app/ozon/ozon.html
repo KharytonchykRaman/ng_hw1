@@ -1,16 +1,16 @@
 <div class="product-card">
-    <div class="price-section">
-      <span class="current-price">{{newPrice}} BYN</span>
-      <span class="old-price">{{oldPrice}}</span>
-      <span class="discount">-{{discount}}%</span>
-    </div>
-    <div class="stock">Осталось {{amount}} шт</div>
-    <div class="brand">PlayStation</div>
-    <div class="product-name">Игровая приставка Sony Playstation 5 Pro Digital...</div>
-    <div class="rating">
-      <span class="stars">★</span>
-      <span class="score">{{rating}}</span>
-      <span class="reviews">{{reviews}} отзывов</span>
-    </div>
-    <button class="buy-button">{{day}} {{month}}</button>
+  <div class="price-section">
+    <span class="current-price">{{ newPrice }} BYN</span>
+    <span class="old-price">{{ oldPrice }}</span>
+    <span class="discount">-{{ discount }}%</span>
   </div>
+  <div class="stock">Осталось {{ amount }} шт</div>
+  <div class="brand">{{ productName }}</div>
+  <div class="product-name">{{ productDesc }}</div>
+  <div class="rating">
+    <span class="stars">★</span>
+    <span class="score">{{ rating }}</span>
+    <span class="reviews">{{ reviews }} отзывов</span>
+  </div>
+  <button class="buy-button">{{ day }} {{ month }}</button>
+</div>
